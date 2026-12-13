@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Different Types of Dementia: 5-Minute Overview</title>
+    <style>
+        /* Theme Variables */
+        :root {
+            --font-family-display: Arial, sans-serif;
+            --font-weight-display: 600;
+            --font-family-content: Arial, sans-serif;
+            --font-weight-content: 400;
+            --font-size-content: 16px;
+            --line-height-content: 1.4;
+        }
+
+        /* LIGHT THEME */
+        body.theme-light {
+            --color-bg-base: #ffffff;
+            --color-bg-elevated: #f8fafc;
+            --color-bg-surface: #f1f5f9;
+            --color-bg-muted: #e2e8f0;
+            --color-text-primary: #0f172a;
+            --color-text-secondary: #475569;
+            --color-text-muted: #64748b;
+            --color-text-accent: #0284c7;
+            --color-primary: #0284c7;
+            --color-primary-foreground: #ffffff;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family-content);
+            font-weight: var(--font-weight-content);
+            font-size: var(--font-size-content);
+            line-height: var(--line-height-content);
+            overflow-x: hidden;
+        }
+
+        /* Slide Container */
+        .slide {
+            width: 960px;
+            height: 540px;
+            margin: 0 auto 20px;
+            display: flex;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Layout Utilities */
+        .row { flex-direction: row; }
+        .col { flex-direction: column; }
+        .center {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .space-between { justify-content: space-between; }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .items-end { align-items: flex-end; }
+        .fill-width { flex: 1; }
+        .fill-height { flex: 1; display: flex; flex-direction: column; }
+
+        /* Spacing */
+        .gap-sm { gap: 0.5rem; }
+        .gap-md { gap: 1rem; }
+        .gap-lg { gap: 1.5rem; }
+        .gap-xl { gap: 2rem; }
+        .gap-2xl { gap: 3rem; }
+
+        .p-12 { padding: 3rem; }
+        .p-16 { padding: 4rem; }
+
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-12 { margin-bottom: 3rem; }
+
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+        .mt-12 { margin-top: 3rem; }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-family-display);
+            font-weight: var(--font-weight-display);
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.25rem; }
+        h3 { font-size: 1.75rem; }
+        h4 { font-size: 1.5rem; }
+
+        .text-6xl { font-size: 3.75rem; }
+        .text-5xl { font-size: 3rem; }
+        .text-4xl { font-size: 2.25rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-base { font-size: 1rem; }
+        .text-sm { font-size: 0.875rem; }
+
+        .font-bold { font-weight: 700; }
+        .font-semibold { font-weight: 600; }
+        .font-medium { font-weight: 500; }
+        .font-normal { font-weight: 400; }
+
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+
+        ul, ol {
+            margin-left: 2rem;
+            line-height: 1.8;
+        }
+
+        ul li { list-style: disc; }
+        li { margin-bottom: 0.75rem; }
+        li:last-child { margin-bottom: 0; }
+
+        /* Card Styles */
+        .card-rect {
+            padding: 2rem;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+    </style>
+</head>
+<body class="theme-light">
+
+    <!-- Slide 1: Title Slide -->
+    <section class="slide p-16 col center" style="background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%); color: #1e293b;">
+        <h1 class="text-6xl mb-4" style="color: #0284c7;">🧠 Types of Dementia</h1>
+        <p class="text-2xl mb-2" style="color: #475569; font-weight: 500;">The 4 Main Types Explained</p>
+        <div style="width: 120px; height: 4px; background-color: #0284c7; margin: 1.5rem auto; border-radius: 2px;"></div>
+        <p class="text-sm mt-4" style="color: #64748b;">60M+ people worldwide • Different brain damage = different symptoms</p>
+    </section>
+
+    <!-- Slide 2: What is Dementia? -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #1e293b;">
+        <h2 class="mb-8" style="color: #0284c7; border-bottom: 3px solid #0284c7; padding-bottom: 1rem;">Dementia 101</h2>
+        <div class="fill-height row gap-xl items-center">
+            <div style="flex: 1; padding: 1.5rem;">
+                <h3 class="text-xl mb-4" style="color: #0284c7;">NOT a normal part of aging</h3>
+                <ul class="text-base" style="color: #475569; line-height: 1.6;">
+                    <li>Progressive loss of memory, thinking, behavior</li>
+                    <li>Damaged brain cells can't communicate</li>
+                    <li>100+ causes, 4 main types (80%+ cases)</li>
+                    <li>60-80% Alzheimer's, mixed types common</li>
+                </ul>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 4rem; color: #0284c7; margin-bottom: 1rem;">🧠➡️❌</div>
+                <p style="color: #64748b; font-size: 0.95rem;">Brain connections break down</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Alzheimer's Disease (60-80%) -->
+    <section class="slide p-16 col center" style="background-color: #f0f9ff; color: #1e293b;">
+        <h2 class="mb-6" style="color: #0284c7;">1. Alzheimer's Disease</h2>
+        <div class="row gap-xl items-center fill-height">
+            <div style="flex: 1; background: linear-gradient(135deg, #bfdbfe 0%, #dbeafe 100%); padding: 2rem; border-radius: 12px;">
+                <h3 style="color: #0284c7; margin-bottom: 1rem;">💭 Memory First</h3>
+                <ul style="color: #1e293b; font-size: 0.95rem;">
+                    <li>60-80% of all dementia cases</li>
+                    <li>Amyloid plaques + tau tangles</li>
+                    <li>Gradual memory loss → confusion → dependency</li>
+                    <li>Hippocampus shrinks first</li>
+                </ul>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 3.5rem; color: #0284c7;">🧠📉</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Vascular Dementia (15-20%) -->
+    <section class="slide p-16 col center" style="background-color: #fef2f2; color: #1e293b;">
+        <h2 class="mb-6" style="color: #dc2626;">2. Vascular Dementia</h2>
+        <div class="row gap-xl items-center fill-height">
+            <div style="flex: 1; background: linear-gradient(135deg, #fecaca 0%, #fecdd3 100%); padding: 2rem; border-radius: 12px;">
+                <h3 style="color: #dc2626; margin-bottom: 1rem;">🚨 Stroke Damage</h3>
+                <ul style="color: #1e293b; font-size: 0.95rem;">
+                    <li>15-20% of cases (often mixed w/ Alzheimer's)</li>
+                    <li>Blood vessel blockages kill brain cells</li>
+                    <li>"Step-wise" decline after strokes</li>
+                    <li>High blood pressure #1 risk factor</li>
+                </ul>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 3.5rem; color: #dc2626;">💔🩸</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Lewy Body Dementia (5-10%) -->
+    <section class="slide p-16 col center" style="background-color: #f3e8ff; color: #1e293b;">
+        <h2 class="mb-6" style="color: #7c3aed;">3. Lewy Body Dementia</h2>
+        <div class="row gap-xl items-center fill-height">
+            <div style="flex: 1; background: linear-gradient(135deg, #e9d5ff 0%, #f3e8ff 100%); padding: 2rem; border-radius: 12px;">
+                <h3 style="color: #7c3aed; margin-bottom: 1rem;">👁️ Hallucinations</h3>
+                <ul style="color: #1e293b; font-size: 0.95rem;">
+                    <li>5-10% of cases</li>
+                    <li>Protein deposits in brain cells</li>
+                    <li>Visual hallucinations + Parkinson symptoms</li>
+                    <li>Day-to-day cognitive fluctuations</li>
+                </ul>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 3.5rem; color: #7c3aed;">👤👻</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Frontotemporal Dementia -->
+    <section class="slide p-16 col center" style="background-color: #f0fdf4; color: #1e293b;">
+        <h2 class="mb-6" style="color: #16a34a;">4. Frontotemporal Dementia</h2>
+        <div class="row gap-xl items-center fill-height">
+            <div style="flex: 1; background: linear-gradient(135deg, #bbf7d0 0%, #dcfce7 100%); padding: 2rem; border-radius: 12px;">
+                <h3 style="color: #16a34a; margin-bottom: 1rem;">😔 Personality Changes</h3>
+                <ul style="color: #1e293b; font-size: 0.95rem;">
+                    <li>10-15% early-onset cases (ages 45-65)</li>
+                    <li>Frontal/temporal lobe nerve cell loss</li>
+                    <li>Behavior changes before memory loss</li>
+                    <li>Language problems, impulsivity</li>
+                </ul>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 3.5rem; color: #16a34a;">🧑‍💼➡️😵</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Key Statistics & Facts -->
+    <section class="slide p-16 col items-start" style="background-color: #f8fafc; color: #1e293b;">
+        <h2 class="mb-6" style="color: #0284c7;">Key Research Facts</h2>
+        <div class="fill-height row gap-lg">
+            <div style="flex: 1; background: #ffffff; padding: 1.5rem; border-left: 4px solid #0284c7; border-radius: 0 8px 8px 0;">
+                <h4 style="color: #0284c7; margin-bottom: 0.8rem;">Prevalence:</h4>
+                <ul style="color: #475569; font-size: 0.9rem;">
+                    <li>60M+ worldwide, 7M+ USA</li>
+                    <li>45%+ have mixed dementia</li>
+                    <li>2x women affected</li>
+                </ul>
+            </div>
+            <div style="flex: 1; background: #ffffff; padding: 1.5rem; border-left: 4px solid #dc2626; border-radius: 0 8px 8px 0;">
+                <h4 style="color: #dc2626; margin-bottom: 0.8rem;">Risk Factors:</h4>
+                <ul style="color: #475569; font-size: 0.9rem;">
+                    <li>Age (biggest risk)</li>
+                    <li>Genetics (APOE4 gene)</li>
+                    <li>High BP, diabetes, smoking</li>
+                    <li>Head trauma history</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: References -->
+    <section class="slide p-16 col items-start" style="background-color: #ffffff; color: #1e293b;">
+        <h2 class="mb-8" style="color: #0284c7;">References [web:47][web:48][web:49]</h2>
+        <div class="fill-height" style="font-size: 0.85rem; line-height: 1.6; color: #475569;">
+            <div style="margin-bottom: 1rem;">
+                <strong>Alzheimer's Association (2025):</strong> 60-80% Alzheimer's, vascular 15-20% [web:47]
+            </div>
+            <div style="margin-bottom: 1rem;">
+                <strong>Echelon Health (2025):</strong> Lewy body & FTD details, mixed dementia stats [web:48]
+            </div>
+            <div style="margin-bottom: 1rem;">
+                <strong>Delaney 2026 Guide:</strong> Frontotemporal early-onset patterns [web:49]
+            </div>
+            <div style="margin-bottom: 1rem;">
+                <strong>WHO (2025):</strong> 60M+ global prevalence [web:55]
+            </div>
+            <p style="color: #64748b; font-size: 0.8rem; margin-top: 2rem;">
+                Data current as of 2026 • All percentages approximate
+            </p>
+        </div>
+    </section>
+
+    <!-- Slide 9: Thank You -->
+    <section class="slide p-16 col center" style="background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%); color: #1e293b;">
+        <h2 class="text-5xl mb-8" style="color: #0284c7;">🧠 Thank You!</h2>
+        <div style="background: #ffffff; padding: 2.5rem; border-radius: 16px; max-width: 700px; box-shadow: 0 12px 24px rgba(0,0,0,0.1);">
+            <p class="text-xl mb-6" style="color: #475569; font-weight: 500;">
+                Different brain damage = different symptoms & treatments
+            </p>
+            <p class="text-lg mb-8" style="color: #16a34a;">
+                Early diagnosis improves outcomes for all types
+            </p>
+            <div style="font-size: 2rem; margin-bottom: 1rem;">❓</div>
+            <p style="color: #64748b; font-size: 1.1rem;">Questions?</p>
+        </div>
+    </section>
+
+</body>
+</html>
