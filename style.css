@@ -1,6 +1,7 @@
 /* ==============================================================
    Keerthika Paturi | Portfolio stylesheet
-   Shared by index.html (About me) and work.html (My work).
+   Shared by index.html (About me), work.html (My work)
+   and art.html (the live Recursive Rooms sketch).
 
    The idea: the site is laid out like my p5.js sketch,
    Recursive Rooms. The page is the sketch's dark background,
@@ -621,4 +622,22 @@ cite {
 
 .site-footer p {
   margin: 0;
+}
+
+
+/* ---------- 10. art.html: the live sketch on its own page ---------- */
+
+/* the canvas sits in the middle of the dark page */
+.sketch-page main {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+/* p5.js sets the canvas to 600 × 600 px; on a narrow phone it
+   shrinks to fit the screen (clicks still land in the right place) */
+.sketch-page canvas {
+  display: block;
+  max-width: 100vw;
+  height: auto !important;
 }
